@@ -1,6 +1,6 @@
 {
   "geode": "6.1.0",
-  "gd": "*",
+  "gd": { "win": "*" },
   "version": "v1.0.0",
   "id": "antoniotai34-collab.input-forgiveness",
   "name": "Input Forgiveness",
