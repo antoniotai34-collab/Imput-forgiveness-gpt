@@ -1,0 +1,18 @@
+{
+  "geode": "5.0.0",
+  "gd": "*",
+  "version": "v1.0.0",
+  "id": "antoniotai34-collab.input-forgiveness",
+  "name": "Input Forgiveness",
+  "developer": "antoniotai34-collab",
+  "description": "Rescues clicks that miss by a few ticks, with a configurable margin.",
+  "tags": ["gameplay", "utility"],
+  "settings": {
+    "enabled": {"type": "bool", "name": "Enabled", "description": "Master switch for the mod.", "default": true},
+    "margin-ms": {"type": "int", "name": "Margin (ms)", "description": "How many milliseconds of physics time a click may be early or late and still count. 0 disables the effect. For reference, 1 tick at 240 TPS is about 4.2 ms.", "default": 25, "min": 0, "max": 150},
+    "early-click-buffer": {"type": "bool", "name": "Rescue early clicks", "description": "If you tap while falling and release before landing, the jump is performed when you land (inside the margin).", "default": true},
+    "late-click-grace": {"type": "bool", "name": "Rescue late clicks", "description": "If you tap just after walking off the edge of a block, the jump still happens (inside the margin).", "default": true},
+    "player-2": {"type": "bool", "name": "Apply to Player 2", "description": "Also correct Player 2's inputs in dual mode.", "default": true},
+    "practice-only": {"type": "bool", "name": "Practice mode only", "description": "Only assist while practice mode is on, so normal runs stay untouched.", "default": false}
+  }
+}
